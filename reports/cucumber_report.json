@@ -1,0 +1,200 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "como-usuario-quiero-administrar-mi-inventario-dentro-de-mi-aplicativo;validar-consulta-exitosa-de-inventario-de-ventas",
+        "keyword": "Scenario",
+        "line": 3,
+        "name": "Validar consulta exitosa de inventario de ventas",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "La API consumida por el usuario es \"https://petstore.swagger.io/v2\"",
+            "match": {
+              "location": "src\\test\\steps\\ordencomprasteps.ts:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 14517499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 5,
+            "name": "el usuario ejecuta la consulta de inventario de ventas",
+            "match": {
+              "location": "src\\test\\steps\\inventarioventassteps.ts:8"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 492360300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 6,
+            "name": "el usuario puede ver correctamente el inventario de ventas",
+            "match": {
+              "location": "src\\test\\steps\\inventarioventassteps.ts:17"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2488000
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "como-usuario-quiero-administrar-mi-inventario-dentro-de-mi-aplicativo",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Como usuario quiero administrar mi inventario dentro de mi aplicativo",
+    "tags": [],
+    "uri": "src\\test\\features\\inventarioventas.feature"
+  },
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "como-usuario-quiero-administrar-mis-ordenes-de-compra-dentro-de-mi-aplicativo-para-un-mejor-manejo-de-mi-inventario;validar-consulta-exitosa-de-una-orden-de-compra",
+        "keyword": "Scenario",
+        "line": 3,
+        "name": "Validar consulta exitosa de una orden de compra",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "La API consumida por el usuario es \"https://petstore.swagger.io/v2\"",
+            "match": {
+              "location": "src\\test\\steps\\ordencomprasteps.ts:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1306899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 5,
+            "name": "el usuario consulta las mascotas disponibles",
+            "match": {
+              "location": "src\\test\\steps\\ordencomprasteps.ts:19"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 182834499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 6,
+            "name": "el usuario crea la orden de compra",
+            "match": {
+              "location": "src\\test\\steps\\ordencomprasteps.ts:31"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3105766099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 7,
+            "name": "el usuario puede consultar la orden de compra realizada",
+            "match": {
+              "location": "src\\test\\steps\\ordencomprasteps.ts:43"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 195961099
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "como-usuario-quiero-administrar-mis-ordenes-de-compra-dentro-de-mi-aplicativo-para-un-mejor-manejo-de-mi-inventario;validar-eliminación-exitosa-de-una-orden-de-compra",
+        "keyword": "Scenario",
+        "line": 9,
+        "name": "Validar eliminación exitosa de una orden de compra",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 10,
+            "name": "La API consumida por el usuario es \"https://petstore.swagger.io/v2\"",
+            "match": {
+              "location": "src\\test\\steps\\ordencomprasteps.ts:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1324800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 11,
+            "name": "el usuario consulta las mascotas disponibles",
+            "match": {
+              "location": "src\\test\\steps\\ordencomprasteps.ts:19"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 99389900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 12,
+            "name": "el usuario crea la orden de compra",
+            "match": {
+              "location": "src\\test\\steps\\ordencomprasteps.ts:31"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3095677499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 13,
+            "name": "el usuario puede eliminar la orden de compra creada",
+            "match": {
+              "location": "src\\test\\steps\\ordencomprasteps.ts:55"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 93063200
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "como-usuario-quiero-administrar-mis-ordenes-de-compra-dentro-de-mi-aplicativo-para-un-mejor-manejo-de-mi-inventario",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Como usuario quiero administrar mis ordenes de compra dentro de mi aplicativo para un mejor manejo de mi inventario",
+    "tags": [],
+    "uri": "src\\test\\features\\ordencompra.feature"
+  }
+]
